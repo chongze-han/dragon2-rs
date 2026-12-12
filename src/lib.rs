@@ -15,4 +15,9 @@ mod tests {
     fn gamma_of_five_is_twenty_four() {
         assert!((gamma(5.0) - 24.0).abs() < 1e-12);
     }
+
+    #[test]
+    fn gamma_of_half_is_sqrt_pi() {
+        assert!((gamma(0.5) - std::f64::consts::PI.sqrt()).abs() < 1e-12);
+    }
 }
