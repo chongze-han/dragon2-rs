@@ -1,0 +1,9 @@
+[package]
+name = "dragon2-rs"
+version = "0.1.0"
+edition = "2024"
+license = "GPL-3.0-or-later"
+description = "DRAGON2 宇宙线传播模型求解器的 Rust 重构"
+
+[dependencies]
+GSL = { version = "7.0.0", features = ["v2_7"] }
