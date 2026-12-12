@@ -32,3 +32,6 @@ rustc-ice-*.txt
 /runs/
 *.fits
 *.log
+
+# 日志由父仓库 APP-CR-002 跟踪
+/logs/
